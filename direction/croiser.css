@@ -1,0 +1,108 @@
+.cross {
+  display: grid;
+  gap: 1rem;
+  overflow-wrap: anywhere;
+  margin-block: 1rem;
+  border-top: 3px solid var(--mint);
+}
+.cross-controls {
+  display: grid;
+  gap: 1rem;
+}
+.cross-examples {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.cross-examples button {
+  font-size: 0.84rem;
+}
+.cross-axes {
+  display: grid;
+  gap: 0.46rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.cross-axes legend {
+  font-weight: 600;
+  margin: 0 0 0.55rem;
+  padding: 0;
+}
+.cross-axes label {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.54rem;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--bg);
+  min-height: 44px;
+  padding: 0.48rem 0.65rem;
+  color: var(--sub);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.cross-axes label:has(:checked) {
+  color: var(--mint);
+  border-color: #438a78;
+  background: #123733;
+}
+.cross-axes input[type='checkbox'] {
+  margin: 0;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  min-height: 0;
+  accent-color: var(--mint);
+  padding: 0;
+  appearance: auto;
+}
+.cross-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 232px), 1fr));
+  gap: 0.75rem;
+}
+.cross [role='status'] {
+  color: var(--mint);
+  font-size: 0.86rem;
+}
+.cross-output .rows {
+  margin: 0 0 0.8rem;
+}
+.cross-output .rows td {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.cross-output td:nth-child(2) {
+  color: var(--mint);
+  font-weight: 620;
+}
+.cross-output table {
+  table-layout: fixed;
+}
+@media (max-width: 600px) {
+  .cross-examples button {
+    flex: auto;
+  }
+  .cross-axes {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 131px), 1fr));
+  }
+  .cross .line {
+    flex-wrap: wrap;
+  }
+  .cross-output .rows {
+    font-size: 0.83rem;
+  }
+}
+.cross-extra summary {
+  color: var(--mint);
+  font-size: 0.9rem;
+  font-weight: 570;
+  padding-block: 0.4rem;
+}
+.cross-extra[open] summary {
+  margin-bottom: 0.65rem;
+}
